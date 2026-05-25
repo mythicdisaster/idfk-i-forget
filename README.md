@@ -11,7 +11,7 @@
 
    ꧁⎝ 𓆩༺✧༻𓆪 ⎠꧂
 
-![](<img width="600" height="338" alt="image" src="https://github.com/user-attachments/assets/a05b3432-10a3-4efa-be99-f866da43f6f3" />)
+![](<img width="600" height="338" alt="image" src="https://github.com/user-attachments/assets/ab00de0f-0b89-41b9-9726-252ab7ee8aef"/>)
 
 <p align="center" 
  
