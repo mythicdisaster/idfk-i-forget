@@ -36,4 +36,5 @@ any ships EXCEPT the obvious ones
 
 REBRANDING...
 
-<img width="735" height="413" alt="image" src="https://github.com/user-attachments/assets/b6f259f3-5ed9-43a2-8af7-918bb0e37691" />
+
+<img width="920" height="368" alt="image" src="https://github.com/user-attachments/assets/6e67989c-386e-4a5a-8b2e-5bd2beb97e0f" />
