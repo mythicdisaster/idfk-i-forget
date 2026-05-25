@@ -1,5 +1,5 @@
 <div align=center>
-<h1 align="center">❝ <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Pathway+Gothic+One&size=30&pause=1000&color=CDC5AE&center=true&vCenter=true&width=440&lines=Girl,+I'm+addicted." alt="Typing SVG" /></a> ❞</h1>
+<h1 align="center">❝ <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Pathway+Gothic+One&size=30&pause=1000&color=1132A3&center=true&vCenter=true&width=440&lines=Girl,+I'm+addicted." alt="Typing SVG" /></a> ❞</h1>
 
 <p align="center" 
   
