@@ -11,7 +11,7 @@
 
    ꧁⎝ 𓆩༺✧༻𓆪 ⎠꧂
 
-![](<img width="600" height="338" alt="image" src="https://github.com/user-attachments/assets/ab00de0f-0b89-41b9-9726-252ab7ee8aef"/>)
+!(<img width="600" height="338" alt="image" src="https://github.com/user-attachments/assets/ab00de0f-0b89-41b9-9726-252ab7ee8aef"/>)
 
 <p align="center" 
  
@@ -34,6 +34,6 @@ c+h at anytime unless the person i'm cuddling with says no
 
 any ships EXCEPT the obvious ones
 
-usually seen as this pony if i'm d3rlord3-ing
+REBRANDING...
 
-<img width="200" height="224" alt="pony-town-&#39; &#39; Isn&#39;t it ironic_ ` `-boop-sit-blinking-padded-4x" src="https://github.com/user-attachments/assets/3898811d-a43c-49d3-8fc7-1cf9ea53ca4f" />
+<img width="735" height="413" alt="image" src="https://github.com/user-attachments/assets/b6f259f3-5ed9-43a2-8af7-918bb0e37691" />
